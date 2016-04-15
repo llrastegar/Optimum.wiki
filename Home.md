@@ -1,10 +1,10 @@
-Welcome to the Encryption wiki!
-This project documents several new and old encryption types very simply in C++. Encryption is run by a very nice polar bear:
+Welcome to the **Encryption** wiki!
+This project documents several new and old encryption types very simply in C++. The Encryption is run by a very nice polar bear:
 
 ![](https://i1.sndcdn.com/avatars-000094229631-6vnbf2-t200x200.jpg)
 
 Encryption types featured:
 
-``XOR``
+1. ``XOR``
 
-``Memory-address Encryption  --  (Local and different to each computer)``
+2. ``Memory-address Encryption  --  (Local and different to and for each computer)``
