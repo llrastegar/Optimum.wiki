@@ -7,4 +7,4 @@ Encryption types featured:
 
 ``XOR``
 
-``Memory-address Encryption (Local and different to each computer)``
+``Memory-address Encryption  --  (Local and different to each computer)``
