@@ -5,4 +5,4 @@ This project documents several new and old encryption types very simply in C++. 
 
 Encryption types featured:
 ``XOR
-Memory-address Encryption (Local and different to each computer)
+Memory-address Encryption (Local and different to each computer)``
