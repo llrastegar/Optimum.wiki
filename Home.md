@@ -22,7 +22,7 @@ Written in a mixture of **C++**, **Python** and **Haskell**
 
 1. ``XOR``
 
-2. ``Memory-address Encryption  --  (*Local* and different to and for each computer)``
+2. ``Memory-address Encryption  --  (Local and different to and for each computer)``
 
 All in **C++**
 
