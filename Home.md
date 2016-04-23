@@ -1,9 +1,11 @@
 Welcome to the **Optimum** wiki!
-This project documents several new and old encryption types very simply in C++. The Encryption is run by a very nice polar bear:
+This project documents several new and old encryption types, as well as a new programming language written very simply in C++. It is meant to combine the best of functional programming, object-oriented programming, ease-of use (no tricky or oversimplified syntax) and intuitive built in functions. The Optimum Language and Encryption folder is run by a very nice polar bear:
 
 ![](https://i1.sndcdn.com/avatars-000094229631-6vnbf2-t200x200.jpg)
 
+
 Current Program types featured:
+
 (/optimum)
 1. ''Optimum Programming Language''
 
