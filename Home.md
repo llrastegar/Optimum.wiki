@@ -6,11 +6,11 @@ This project documents several new and old encryption types, as well as a new pr
 
 Current Program types featured:
 
-(/optimum)
-1. ''Optimum Programming Language''
+(from `/optimum`)
+1. `Optimum Programming Language`
 
 
-(/encryption):
+(from `/encryption`):
 
 1. ``XOR``
 
