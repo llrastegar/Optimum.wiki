@@ -12,7 +12,7 @@ Current Program types featured:
 1. `Optimum Programming Language`
     
 
-Written in a mixture of **C++**, **Python** and **Haskell**
+Written in a mixture of **C++**, **Python**, **Haskell**, **Halide** and **Dart**
 
 -------
 
